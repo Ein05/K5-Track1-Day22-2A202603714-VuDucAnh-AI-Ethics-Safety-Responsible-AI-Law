@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: Chưa được cung cấp; phần dưới đây do cá nhân tự tổng hợp, chưa thay thế kết quả thảo luận của bàn.
-- Thành viên và ngành: Vũ Đức Anh — HR / tuyển dụng. Hiện chưa có dữ liệu của các thành viên khác.
+- Bàn số: Không ghi nhận — tôi làm phần này một mình.
+- Thành viên và ngành: Vũ Đức Anh — HR / tuyển dụng. Không đưa thêm thành viên vì tôi không có dữ liệu thảo luận của bàn.
 
 ## A · Tổng hợp theo ngành
 
